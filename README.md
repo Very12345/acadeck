@@ -81,3 +81,9 @@ python skills/acadeck/scripts/test_native_revision.py
 - [第三方模板署名](skills/acadeck/assets/templates/ATTRIBUTION.md)和[图标许可](skills/acadeck/assets/icons/LICENSE.md)
 
 仓库用于维护技能、脚本和文档。答辩稿、实验素材和运行时快照放在各自项目里。
+
+## 发布历史与许可
+
+公开仓库从清理后的发布快照开始。早期开发历史包含本地运行产物、视频和参考件，保留在原工作仓库。
+
+项目原创代码使用 [MIT License](LICENSE)。随附模板和图标分别适用[模板许可](skills/acadeck/assets/templates/ATTRIBUTION.md)和[图标许可](skills/acadeck/assets/icons/LICENSE.md)。
